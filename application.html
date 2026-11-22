@@ -28,19 +28,22 @@
               <option>BSc Information Technology</option>
               <option>Bachelor of Business Administration</option>
               <option>Bachelor of Education</option>
+              <option value="dit-computer-engineering">Bachelor of Engineering in Computer Engineering (DIT)</option>
             </select>
           </div>
           <div>
-            <label for="semester">Semester</label>
+            <label for="semester">Year and semester</label>
             <select id="semester" required>
-              <option value="" selected disabled>Select a semester</option>
-              <option>Semester 1</option>
-              <option>Semester 2</option>
+              <option value="" selected disabled>Select a year and semester</option>
+              <option value="y1s1">Year 1, Semester 1</option>
+              <option value="y1s2">Year 1, Semester 2</option>
+              <option value="y2s1">Year 2, Semester 1</option>
+              <option value="y2s2">Year 2, Semester 2</option>
             </select>
           </div>
         </div>
       </section>
-      <fieldset class="card">
+      <fieldset class="card module-options sample-modules">
         <legend class="visually-hidden">Modules and subjects</legend>
         <h2>Modules and subjects</h2>
         <p class="muted">Select from the sample introductory modules below.</p>
@@ -49,6 +52,59 @@
           <label class="module"><input type="checkbox"><span><strong>Academic Communication</strong><small>COM 101 · 3 credits</small></span></label>
           <label class="module"><input type="checkbox"><span><strong>Quantitative Methods</strong><small>MAT 101 · 3 credits</small></span></label>
           <label class="module"><input type="checkbox"><span><strong>Principles of Management</strong><small>BUS 101 · 3 credits</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="card module-options engineering-y1s1">
+        <legend class="visually-hidden">Year 1, Semester 1 modules and subjects</legend>
+        <h2>Year 1, Semester 1 modules</h2>
+        <div class="module-list">
+          <label class="module"><input type="checkbox" value="COU 07101"><span><strong>Computer Basics and Office Applications</strong><small>COU 07101</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07102"><span><strong>Programming Fundamentals</strong><small>COU 07102</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07103"><span><strong>Computer Networking</strong><small>COU 07103</small></span></label>
+          <label class="module"><input type="checkbox" value="ETU 07122"><span><strong>Fundamentals of Analogue Electronics</strong><small>ETU 07122</small></span></label>
+          <label class="module"><input type="checkbox" value="GSU 07111"><span><strong>Basics of Technical Communication Skills</strong><small>GSU 07111</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="card module-options engineering-y1s2">
+        <legend class="visually-hidden">Year 1, Semester 2 modules and subjects</legend>
+        <h2>Year 1, Semester 2 modules</h2>
+        <div class="module-list">
+          <label class="module"><input type="checkbox" value="COU 07201"><span><strong>Web Design and Hosting</strong><small>COU 07201</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07202"><span><strong>Microprocessor Technologies</strong><small>COU 07202</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07203"><span><strong>Industrial Practical Training</strong><small>COU 07203</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07204"><span><strong>Computer Maintenance and Repair</strong><small>COU 07204</small></span></label>
+          <label class="module"><input type="checkbox" value="ETU 07224"><span><strong>Fundamentals of Digital Electronics</strong><small>ETU 07224</small></span></label>
+          <label class="module"><input type="checkbox" value="GSU 07212"><span><strong>Algebra and Applications of Integrals</strong><small>GSU 07212</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="card module-options engineering-y2s1">
+        <legend class="visually-hidden">Year 2, Semester 1 modules and subjects</legend>
+        <h2>Year 2, Semester 1 modules</h2>
+        <div class="module-list">
+          <label class="module"><input type="checkbox" value="COU 07301"><span><strong>Operating Systems</strong><small>COU 07301</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07302"><span><strong>Microprocessor and Computer Architecture</strong><small>COU 07302</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07303"><span><strong>Computer Programming</strong><small>COU 07303</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07304"><span><strong>Data Communication and Networking</strong><small>COU 07304</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07305"><span><strong>Multimedia Systems</strong><small>COU 07305</small></span></label>
+          <label class="module"><input type="checkbox" value="ETU 07321"><span><strong>Analogue Electronics</strong><small>ETU 07321</small></span></label>
+          <label class="module"><input type="checkbox" value="ETU 07323"><span><strong>Instrumentation and Measurements</strong><small>ETU 07323</small></span></label>
+          <label class="module"><input type="checkbox" value="GSU 07312"><span><strong>Engineering Mathematics</strong><small>GSU 07312</small></span></label>
+          <label class="module"><input type="checkbox" value="GSU 07313"><span><strong>Technical Communication Skills</strong><small>GSU 07313</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="card module-options engineering-y2s2">
+        <legend class="visually-hidden">Year 2, Semester 2 modules and subjects</legend>
+        <h2>Year 2, Semester 2 modules</h2>
+        <div class="module-list">
+          <label class="module"><input type="checkbox" value="COU 07401"><span><strong>Database Concepts and Design</strong><small>COU 07401</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07402"><span><strong>Computer Engineering Drawing</strong><small>COU 07402</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07403"><span><strong>System Analysis and Design</strong><small>COU 07403</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07404"><span><strong>Object Oriented Programming</strong><small>COU 07404</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07405"><span><strong>Geographic Information System</strong><small>COU 07405</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07406"><span><strong>Industrial Practical Training</strong><small>COU 07406</small></span></label>
+          <label class="module"><input type="checkbox" value="COU 07408"><span><strong>Electronic Commerce</strong><small>COU 07408</small></span></label>
+          <label class="module"><input type="checkbox" value="ETU 07425"><span><strong>Digital Electronics</strong><small>ETU 07425</small></span></label>
+          <label class="module"><input type="checkbox" value="GSU 07415"><span><strong>Probability and Statistics</strong><small>GSU 07415</small></span></label>
         </div>
       </fieldset>
       <div class="form-footer">
