@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module application | Mavuno University</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="portal">
+  <header class="site-header">
+    <div class="header-content">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">M</span> Mavuno University</a>
+      <a href="index.html">Back to sign in</a>
+    </div>
+  </header>
+  <main class="application">
+    <p class="eyebrow">Admissions portal</p>
+    <h1>Module application</h1>
+    <p class="muted">Choose a programme and select the modules or subjects you’d like to study.</p>
+    <form class="application-form" action="confirmation.html">
+      <section class="card" aria-labelledby="programme-heading">
+        <h2 id="programme-heading">Programme details</h2>
+        <div class="fields">
+          <div>
+            <label for="programme">Programme</label>
+            <select id="programme" required>
+              <option value="" selected disabled>Select a programme</option>
+              <option>BSc Information Technology</option>
+              <option>Bachelor of Business Administration</option>
+              <option>Bachelor of Education</option>
+            </select>
+          </div>
+          <div>
+            <label for="semester">Semester</label>
+            <select id="semester" required>
+              <option value="" selected disabled>Select a semester</option>
+              <option>Semester 1</option>
+              <option>Semester 2</option>
+            </select>
+          </div>
+        </div>
+      </section>
+      <fieldset class="card">
+        <legend class="visually-hidden">Modules and subjects</legend>
+        <h2>Modules and subjects</h2>
+        <p class="muted">Select from the sample introductory modules below.</p>
+        <div class="module-list">
+          <label class="module"><input type="checkbox"><span><strong>Introduction to Computing</strong><small>ICT 101 · 3 credits</small></span></label>
+          <label class="module"><input type="checkbox"><span><strong>Academic Communication</strong><small>COM 101 · 3 credits</small></span></label>
+          <label class="module"><input type="checkbox"><span><strong>Quantitative Methods</strong><small>MAT 101 · 3 credits</small></span></label>
+          <label class="module"><input type="checkbox"><span><strong>Principles of Management</strong><small>BUS 101 · 3 credits</small></span></label>
+        </div>
+      </fieldset>
+      <div class="form-footer">
+        <p class="muted">Design preview. Your selections are temporary.</p>
+        <button type="submit">Submit demo application</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
