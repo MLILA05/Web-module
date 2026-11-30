@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preview student registration for Mavuno University.">
+  <title>Register | Mavuno University</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login">
+  <main class="login-layout">
+    <section class="intro" aria-label="Mavuno University admissions">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">M</span> Mavuno University</a>
+      <div class="intro-copy">
+        <p class="eyebrow">Admissions portal</p>
+        <h1>New applicant registration</h1>
+      </div>
+      <p class="intro-footer">Office of Admissions</p>
+    </section>
+    <section class="login-panel" aria-labelledby="registration-heading">
+      <div class="login-content">
+        <h2 id="registration-heading">Register</h2>
+        <p class="muted" id="registration-note">Use sample details. The demo displays your name and email without saving them.</p>
+        <form action="registration-result.php" method="post" aria-describedby="registration-note">
+          <label for="full-name">Full name</label>
+          <input id="full-name" name="full_name" type="text" placeholder="Your full name" maxlength="120" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="student@example.com" maxlength="254" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Enter a sample password" autocomplete="new-password" required>
+          <button type="submit">Send registration details</button>
+        </form>
+        <p class="account-link"><a href="index.html">Back to sign in</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

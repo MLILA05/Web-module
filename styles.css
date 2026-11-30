@@ -78,6 +78,7 @@ h1, .login-content h2 { font-family: Georgia, serif; font-weight: 500; line-heig
 .login-content h2 { margin: .5rem 0 .85rem; font-size: 3.4rem; }
 .muted { color: var(--muted); }
 .login-content form { display: grid; margin-top: 2rem; }
+.account-link { margin-top: 1.25rem; }
 label { display: block; margin-bottom: .4rem; font-size: .9375rem; font-weight: 650; }
 input, select, button { font: inherit; }
 input:not([type=checkbox]), select {
